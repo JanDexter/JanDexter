@@ -29,12 +29,6 @@ Beyond product engineering, I dedicate time to building the local developer ecos
 | **reckon** | Version-controlled memory for codebases: automatically maintains a `MEMOIR.md` per module to catch regressions before they leave the IDE. Rust CLI and MCP server. | [Code](https://github.com/JanDexter/reckon) |
 | **Odoo Hotel Module** | Custom Odoo addon managing hospitality workflows: room types, folio charges, and real-time booking data. | [Code](https://github.com/JanDexter/Odoo-hotel-addon) |
 
-### Kusina: Portfolio Template Collection
-
-A collection of 11 developer portfolio starters built with React, Tailwind CSS, and shadcn/ui across distinct design systems: brutalist, terminal, retro, minimal, and editorial. Free to fork.
-
-**[Browse the collection →](https://github.com/search?q=user%3AJanDexter+topic%3Aportfolio-template&type=repositories)**
-
 ---
 
 ## Not Public
